@@ -15,8 +15,6 @@ from enum import Enum
 import git
 from pydantic import BaseModel, Field
 
-import utils.transport
-import utils.session
 # Default number of context lines to show in diff output
 DEFAULT_CONTEXT_LINES = 3
 
