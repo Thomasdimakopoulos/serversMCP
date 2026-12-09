@@ -15,8 +15,6 @@ from enum import Enum
 import git
 from pydantic import BaseModel
 
-import utils.transport
-import utils.session
 class GitStatus(BaseModel):
     repo_path: str
 
