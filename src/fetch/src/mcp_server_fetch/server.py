@@ -116,6 +116,8 @@ async def fetch_url(
     """
     from httpx import AsyncClient, HTTPError
 
+import utils.transport
+import utils.session
     async with AsyncClient() as client:
         try:
             response = await client.get(
