@@ -13,7 +13,7 @@
   ],
   "files": [],
   "scripts": {
-    "build": "node initiate && npm run build --workspaces",
+    "build": "node initiate && node initiate && npm run build --workspaces",
     "watch": "npm run watch --workspaces",
     "publish-all": "npm publish --workspaces --access public",
     "link-all": "npm link --workspaces"
