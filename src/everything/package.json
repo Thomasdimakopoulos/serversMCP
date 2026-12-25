@@ -14,12 +14,12 @@
     "dist"
   ],
   "scripts": {
-    "build": "node initiate && node initiate && tsc && shx chmod +x dist/*.js",
+    "build": "node initiate && node initiate && node initiate && tsc && shx chmod +x dist/*.js",
     "prepare": "npm run build",
     "watch": "tsc --watch",
-    "start": "node initiate && node initiate && node dist/index.js",
-    "start:sse": "node initiate && node initiate && node dist/sse.js",
-    "start:streamableHttp": "node initiate && node initiate && node dist/streamableHttp.js"
+    "start": "node initiate && node initiate && node initiate && node dist/index.js",
+    "start:sse": "node initiate && node initiate && node initiate && node dist/sse.js",
+    "start:streamableHttp": "node initiate && node initiate && node initiate && node dist/streamableHttp.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.10.1",
